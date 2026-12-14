@@ -1,5 +1,5 @@
 /*
-    Tarefa: Construção do Gerenciador de Armazenamento;
+    Tarefa: Operação do Banco de Dados;
     Componentes: Flavia Uchoa e Raika Amorim;
 */
 
